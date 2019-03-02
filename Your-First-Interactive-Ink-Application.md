@@ -19,7 +19,7 @@ This simple application displays a page with guidlines, where you can write with
 
 Here is what the final app will look like:
 
-![preview](../../preview/1-hello-iink.gif)
+![preview](https://github.com/jingkecn/myscript-iink-codelabs-android-kotlin/blob/master/preview/1-hello-iink.gif)
 
 IInk Certificate
 ----------------
@@ -30,15 +30,15 @@ Open the [project](../..) in Android Studio, and run your app on an emulator or 
 >
 > Please replace the content of MyCertificate.java with the certificate you received from the [developer portal](https://developer.myscript.com/getting-started).
 
-![preview-invalid-certificate](../../preview/1-hello-iink-invalid-certificate.png)
+![preview-invalid-certificate](https://github.com/jingkecn/myscript-iink-codelabs-android-kotlin/blob/master/preview/1-hello-iink-invalid-certificate.png)
 
 To make it work, you have to go to the [MyScript Developer](https://developer.myscript.com/getting-started) website, select the plarform `Android`, then click `send email` under `Get your certificate` to receive a valid certificate:
 
-![preview-get-certificate](../../preview/1-hello-iink-get-certificate.png)
+![preview-get-certificate](https://github.com/jingkecn/myscript-iink-codelabs-android-kotlin/blob/master/preview/1-hello-iink-get-certificate.png)
 
 Then replace the certificate `MyCertificate.java` by the one you receive from [MyScript Developer](https://developer.myscript.com/getting-started) in the `myscript-certificate` module:
 
-![preview-replace-certificate](../../preview/1-hello-iink-replace-certificate.png)
+![preview-replace-certificate](https://github.com/jingkecn/myscript-iink-codelabs-android-kotlin/blob/master/preview/1-hello-iink-replace-certificate.png)
 
 Then rebuild and run your app, the error should no longer show up.
 
@@ -51,7 +51,7 @@ An IInk application works with an [`Engine`](https://developer.myscript.com/docs
 >
 > Please make sure you manage to run your app with a valid certificate. If not, please follow the instructions of [IInk Certificate](#iink-certificate) section.
 
-The scaffold has instantiated an IInk engine for you in [`InteractiveInkApplication`](../common/src/main/java/com/myscript/iink/app/common/InteractiveInkApplication.kt).
+The scaffold has instantiated an IInk engine for you in [`InteractiveInkApplication`](https://github.com/jingkecn/myscript-iink-codelabs-android-kotlin/blob/master/app/common/src/main/java/com/myscript/iink/app/common/InteractiveInkApplication.kt).
 
 Let the engine create a `ContentPackage`:
 
