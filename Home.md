@@ -14,4 +14,4 @@ Welcome to Code Labs for MyScript Interactive Ink
 Contents
 --------
 
-- [Your First Interactive Ink Application](app/1-hello-iink)
+- [Your First Interactive Ink Application](your-first-interactive-ink-application)
