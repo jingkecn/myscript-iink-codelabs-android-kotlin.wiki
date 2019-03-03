@@ -1,6 +1,3 @@
-Your First Interactive Ink Application
-======================================
-
 In this pratical, you'll learn how to create and run our first Interactive Ink (abbr. as **IInk** in the following context) application from the [scaffold](https://github.com/jingkecn/myscript-iink-scaffold-android-kotlin):
 
 - How to create an IInk engine.
