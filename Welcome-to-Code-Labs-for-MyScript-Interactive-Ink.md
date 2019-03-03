@@ -1,6 +1,3 @@
-Welcome to Code Labs for MyScript Interactive Ink
-=================================================
-
 [MyScript Developer](https://developer.myscript.com/) provides a complete developer guide of programming with [Interacrive Ink SDK](https://developer.myscript.com/docs/interactive-ink/1.3/overview/about/), however, the Code Labs in this project are aimed at hands-on coding experience by stepping you throught the process of buiding a small application or integrating Interactive Ink into an existing application.
 
 > [!Disclamer]
